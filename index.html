@@ -1,35 +1,312 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
-
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>My Portfolio</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Amith T — second-year Electrical and Computer Engineering student at TKM College of Engineering, Kollam.">
+  <meta name="theme-color" content="#f4f5f0">
+  <title>Amith T — Electrical &amp; Computer Engineering</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
   <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
-  <header class="hero">
-    <h1 id="name"></h1>
-    <p id="tagline"></p>
-    <nav id="links"></nav>
+  <div class="page-grid" aria-hidden="true"></div>
+
+  <div class="cosmic-backdrop" aria-hidden="true">
+    <span class="nebula nebula-one"></span>
+    <span class="nebula nebula-two"></span>
+    <span class="shooting-star"></span>
+  </div>
+
+  <header class="topbar">
+    <nav class="nav wrap" aria-label="Main navigation">
+      <a class="brand" href="#home" aria-label="Amith T home">AT<span>.</span></a>
+
+      <div class="nav-links">
+        <a href="#about">About</a>
+        <a href="#focus">Focus</a>
+        <a href="#projects">Projects</a>
+        <a class="nav-cta" href="#contact">Let's connect <span>↗</span></a>
+      </div>
+    </nav>
   </header>
+
   <main>
-    <section>
-      <h2>About</h2>
-      <p id="bio"></p>
+    <section class="hero wrap" id="home">
+      <div class="hero-main">
+        <div class="availability">
+          <span class="pulse"></span>
+          SECOND-YEAR B.TECH STUDENT
+          <span class="availability-line"></span>
+          KOLLAM, INDIA
+        </div>
+
+        <p class="intro-label">HELLO, I'M</p>
+
+        <h1>Amith<br><span>T.</span></h1>
+
+        <div class="hero-role">
+          Electrical <i>&amp;</i> Computer<br>
+          Engineering
+        </div>
+
+        <p class="hero-summary">
+          I’m exploring the space where electronics meets computing —
+          learning by building, experimenting and solving practical problems.
+        </p>
+
+        <div class="hero-buttons">
+          <a class="btn btn-dark" href="#projects">
+            Explore projects <span>↘</span>
+          </a>
+          <a class="text-button" href="#about">
+            A little about me <span>→</span>
+          </a>
+        </div>
+
+        <div class="hero-meta">
+          <span>TKM COLLEGE OF ENGINEERING</span>
+          <span class="meta-dot">/</span>
+          <span>B.TECH · YEAR 02</span>
+        </div>
+      </div>
+
+      <div class="hero-visual" aria-label="Abstract electronic circuit-inspired illustration">
+        <div class="visual-top">
+          <span>ENGINEERING / 001</span>
+          <span>2026—27</span>
+        </div>
+
+        <div class="circuit-art">
+          <div class="circuit-ring ring-a"></div>
+          <div class="circuit-ring ring-b"></div>
+          <div class="circuit-ring ring-c"></div>
+
+          <div class="circuit-cross cross-one"></div>
+          <div class="circuit-cross cross-two"></div>
+
+          <div class="circuit-node node-one"></div>
+          <div class="circuit-node node-two"></div>
+          <div class="circuit-node node-three"></div>
+
+          <div class="monogram">A<span>T</span></div>
+
+          <div class="circuit-caption">
+            CURIOSITY<br>
+            IN MOTION<span>✳</span>
+          </div>
+        </div>
+
+        <div class="visual-bottom">
+          <span>LEARN. BUILD. ITERATE.</span>
+          <span class="visual-index">01 / 04</span>
+        </div>
+      </div>
+
+      <a class="scroll-cue" href="#about">
+        <span class="scroll-line"></span>
+        SCROLL TO EXPLORE
+      </a>
     </section>
-    <section>
-      <h2>Skills</h2>
-      <ul id="skills" class="chips"></ul>
+
+    <section class="about section-pad" id="about">
+      <div class="wrap two-col">
+        <div>
+          <p class="kicker">01 / ABOUT</p>
+          <h2>Curious by nature.<br><em>Engineer in progress.</em></h2>
+        </div>
+
+        <div class="about-copy">
+          <p class="large-copy">
+            I’m a second-year B.Tech student in Electrical and Computer
+            Engineering at TKM College of Engineering, Kollam.
+          </p>
+
+          <p>
+            I enjoy understanding how hardware and software work together.
+            From digital logic and circuit fundamentals to programming and
+            simulation, I’m building a foundation through coursework and
+            hands-on project work.
+          </p>
+
+          <div class="education-strip">
+            <div class="edu-icon">TKM<span>CE</span></div>
+
+            <div>
+              <strong>TKM College of Engineering</strong>
+              <small>Kollam, Kerala · B.Tech · Electrical and Computer Engineering</small>
+            </div>
+
+            <span class="edu-year">YEAR 02</span>
+          </div>
+        </div>
+      </div>
     </section>
-    <section>
-      <h2>Projects</h2>
-      <div id="projects" class="grid"></div>
+
+    <section class="focus section-pad wrap" id="focus">
+      <div class="section-heading">
+        <div>
+          <p class="kicker">02 / WHAT I'M LEARNING</p>
+          <h2>Areas of <em>focus.</em></h2>
+        </div>
+
+        <p class="heading-note">
+          A growing toolkit across electronics, code and engineering software.
+        </p>
+      </div>
+
+      <div class="focus-grid">
+        <article class="focus-card focus-feature">
+          <span class="card-number">01 — HARDWARE</span>
+          <div class="focus-symbol">⌁</div>
+          <h3>Electronics<br>&amp; Digital Systems</h3>
+          <p>Digital electronics, circuit fundamentals, sensors and logic design.</p>
+          <span class="card-foot">UNDERGRADUATE STUDY</span>
+        </article>
+
+        <article class="focus-card">
+          <span class="card-number">02 — CODE</span>
+          <div class="focus-symbol">{ }</div>
+          <h3>Programming</h3>
+          <p>C programming, problem solving, HTML and CSS.</p>
+          <span class="card-foot">BUILDING THE BASICS</span>
+        </article>
+
+        <article class="focus-card">
+          <span class="card-number">03 — TOOLS</span>
+          <div class="focus-symbol">◫</div>
+          <h3>Simulation<br>&amp; Design Tools</h3>
+          <p>MATLAB, Logisim Evolution, Git and GitHub.</p>
+          <span class="card-foot">PRACTICE &amp; EXPERIMENT</span>
+        </article>
+      </div>
+
+      <p class="skills-note">
+        Skills and tools listed reflect my current learning areas and may
+        evolve as I gain experience.
+      </p>
+    </section>
+
+    <section class="projects section-pad" id="projects">
+      <div class="wrap">
+        <div class="section-heading">
+          <div>
+            <p class="kicker">03 / SELECTED WORK</p>
+            <h2>Projects &amp; <em>experiments.</em></h2>
+          </div>
+
+          <p class="heading-note">
+            A look at the engineering ideas I’m currently developing.
+          </p>
+        </div>
+
+        <div class="project-list">
+          <article class="project-row">
+            <div class="project-id">PROJECT<br>01</div>
+
+            <div class="project-content">
+              <div class="project-type">ENERGY MANAGEMENT / SECURITY</div>
+              <h3>Hostel Energy<br>&amp; Security System</h3>
+
+              <p>
+                An electronics project focused on occupancy monitoring,
+                energy management and hostel security.
+              </p>
+
+              <div class="tags">
+                <span>Digital Logic</span>
+                <span>Sensors</span>
+                <span>Electronics</span>
+              </div>
+            </div>
+
+            <div class="project-art art-energy" aria-hidden="true">
+              <div class="art-grid"></div>
+              <div class="energy-orbit"></div>
+              <span>H / 01</span>
+            </div>
+          </article>
+
+          <article class="project-row">
+            <div class="project-id">PROJECT<br>02</div>
+
+            <div class="project-content">
+              <div class="project-type">MULTI-SENSOR / ALERT SYSTEM</div>
+              <h3>Multidisaster Monitoring<br>&amp; Alert System</h3>
+
+              <p>
+                A digital electronics project concept for monitoring multiple
+                emergency conditions using sensor inputs, ADC and alert logic.
+              </p>
+
+              <div class="tags">
+                <span>ADC</span>
+                <span>Digital Electronics</span>
+                <span>Monitoring</span>
+              </div>
+            </div>
+
+            <div class="project-art art-alert" aria-hidden="true">
+              <div class="alert-core">!</div>
+              <span>ALERT / 02</span>
+              <div class="alert-wave"></div>
+            </div>
+          </article>
+        </div>
+
+        <p class="project-disclaimer">
+          Project descriptions are concise summaries. Add photographs,
+          circuit diagrams and repository links as the projects progress.
+        </p>
+      </div>
+    </section>
+
+    <section class="contact section-pad wrap" id="contact">
+      <p class="kicker">04 / CONTACT</p>
+
+      <div class="contact-layout">
+        <h2>Have an idea?<br><em>Let’s connect.</em></h2>
+
+        <div class="contact-side">
+          <p>
+            I’m interested in learning, sharing ideas and connecting with
+            people working across engineering and technology.
+          </p>
+
+          <div class="social-links">
+            <!-- Replace these placeholder links with your actual profiles. -->
+            <a href="https://github.com/yourusername" target="_blank" rel="noopener noreferrer">
+              GitHub <span>↗</span>
+            </a>
+
+            <a href="https://www.linkedin.com/in/yourusername/" target="_blank" rel="noopener noreferrer">
+              LinkedIn <span>↗</span>
+            </a>
+
+            <a href="mailto:your.email@example.com">
+              Email <span>↗</span>
+            </a>
+          </div>
+
+          <small class="replace-note">
+            Remember to replace the placeholder links with your own profiles.
+          </small>
+        </div>
+      </div>
     </section>
   </main>
-  <footer id="footer"></footer>
-  <script src="script.js"></script>
-</body>
 
+  <footer class="footer">
+    <div class="wrap footer-inner">
+      <a class="brand" href="#home">AT<span>.</span></a>
+      <span>DESIGNED &amp; BUILT BY AMITH T</span>
+      <a href="#home">BACK TO TOP ↑</a>
+    </div>
+  </footer>
+</body>
 </html>
