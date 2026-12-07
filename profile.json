@@ -1,19 +1,13 @@
+
 {
-    "name": "Your Name",
-    "tagline": "Your one-line introduction",
-    "bio": "Write 2 or 3 sentences about yourself.",
-    "skills": [
-        "Git",
-        "HTML"
-    ],
-    "projects": [
-        {
-            "title": "My first project",
-            "desc": "What it does.",
-            "link": "https://github.com/yourname"
-        }
-    ],
-    "links": {
-        "github": "https://github.com/yourname"
-    }
+  "name": "AMITH T",
+  "education": {
+    "degree": "B.Tech",
+    "branch": "Electrical and Computer Engineering",
+    "college": "TKM College of Engineering",
+    "location": "Kollam, Kerala",
+    "year": "Second Year"
+  },
+  "tagline": "B.Tech Electrical and Computer Engineering Student | Technology Enthusiast",
+  "bio": "I am a second-year B.Tech student in Electrical and Computer Engineering at TKM College of Engineering, Kollam. I am passionate about electronics, programming, emerging technologies and innovative engineering solutions. I enjoy learning new skills and developing practical projects."
 }
